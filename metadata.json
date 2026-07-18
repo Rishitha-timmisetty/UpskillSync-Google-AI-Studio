@@ -1,0 +1,6 @@
+{
+  "name": "UpskillSync",
+  "description": "Syncing your daily routine with career progression - Dynamic AI-optimized calendar builder",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
